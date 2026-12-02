@@ -15,6 +15,26 @@ Visualization Manager:
       Color: 200; 200; 200
       Value: true
     - Class: rviz_default_plugins/Map
+      Name: Water depth (dark = deep)
+      Enabled: true
+      Topic:
+        Value: /bathymetry
+        Depth: 1
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+        Reliability Policy: Reliable
+      Color Scheme: map
+      Alpha: 0.35
+      Draw Behind: true
+      Value: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Bay labels
+      Enabled: true
+      Topic:
+        Value: /bay_labels
+        Durability Policy: Transient Local
+      Value: true
+    - Class: rviz_default_plugins/Map
       Name: Vent probability map
       Enabled: true
       Topic:
@@ -25,7 +45,7 @@ Visualization Manager:
         Reliability Policy: Reliable
       Color Scheme: costmap
       Alpha: 0.8
-      Draw Behind: true
+      Draw Behind: false
       Value: true
     - Class: rviz_default_plugins/Path
       Name: True track

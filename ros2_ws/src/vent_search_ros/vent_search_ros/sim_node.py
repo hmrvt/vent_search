@@ -17,6 +17,8 @@ Publishes
   /current/heading          std_msgs/Float64         measured direction the current flows toward, rad
   /truth/odom, /truth/path  ground truth for display and scoring
   /truth/vents              visualization_msgs/MarkerArray (latched)
+  /bathymetry               nav_msgs/OccupancyGrid (latched): water depth, 0 = shore-shallow, 100 = 20 m
+  /bay_labels               visualization_msgs/MarkerArray (latched): "shore", "open sea", north arrow
   /truth/score              std_msgs/String          live score of /vent_reports against the truth
 Subscribes
   /cmd_vel                  geometry_msgs/Twist      linear.x speed (m/s), angular.z yaw rate (rad/s)
@@ -33,7 +35,7 @@ from rosgraph_msgs.msg import Clock
 from std_msgs.msg import Float64, Bool, Empty, String
 from geometry_msgs.msg import Twist, TwistWithCovarianceStamped, PoseArray, PoseStamped
 from sensor_msgs.msg import Imu, NavSatFix, NavSatStatus
-from nav_msgs.msg import Odometry, Path
+from nav_msgs.msg import Odometry, Path, OccupancyGrid
 from visualization_msgs.msg import Marker, MarkerArray
 
 from ventsearch.field import Field
@@ -81,6 +83,8 @@ class SimNode(Node):
         self.pub_truth_path = pub(Path, "/truth/path", 1)
         self.pub_vents = pub(MarkerArray, "/truth/vents", LATCHED)
         self.pub_score = pub(String, "/truth/score", 10)
+        self.pub_bathy = pub(OccupancyGrid, "/bathymetry", LATCHED)
+        self.pub_labels = pub(MarkerArray, "/bay_labels", LATCHED)
 
         self.create_subscription(Twist, "/cmd_vel", self.on_cmd, 10)
         self.create_subscription(Empty, "/surface_request", self.on_surface, 10)
@@ -90,6 +94,7 @@ class SimNode(Node):
         self.path.header.frame_id = FRAME_MAP
         self.last_path_xy = None
         self.publish_vents()
+        self.publish_bay()
         self.initial_fix_sent = 0
         self.create_timer(self.dt / float(p("time_scale")), self.tick)
         self.get_logger().info(
@@ -198,6 +203,53 @@ class SimNode(Node):
             m.color.r, m.color.g, m.color.b, m.color.a = 0.1, 0.1, 0.1, 0.8
             arr.markers.append(m)
         self.pub_vents.publish(arr)
+
+
+    def publish_bay(self):
+        """Seabed depth as a background layer, plus labels, so the bay is readable in RViz.
+        Depth is interpolated from the 140 diver measurements (ventsearch.field)."""
+        f = self.field
+        m = OccupancyGrid()
+        m.header.frame_id = FRAME_MAP
+        m.info.resolution = float(f.cell)
+        m.info.height, m.info.width = int(f.shape[0]), int(f.shape[1])
+        m.info.origin.position.x, m.info.origin.position.y = float(f.x0), float(f.y0)
+        m.info.origin.position.z = -0.2                      # under the probability map
+        m.info.origin.orientation.w = 1.0
+        m.data = np.clip(np.round(f.depth / 20.0 * 100), 0, 100).astype(np.int8).ravel().tolist()
+        self.pub_bathy.publish(m)
+
+        arr = MarkerArray()
+        cx = float((f.x0 + f.x1) / 2)
+
+        def text(i, x, y, txt, size=25.0):
+            t = Marker()
+            t.header.frame_id = FRAME_MAP
+            t.ns, t.id = "bay_labels", i
+            t.type, t.action = Marker.TEXT_VIEW_FACING, Marker.ADD
+            t.pose.position.x, t.pose.position.y, t.pose.position.z = x, y, 5.0
+            t.pose.orientation.w = 1.0
+            t.scale.z = size
+            t.color.r = t.color.g = t.color.b = 0.25
+            t.color.a = 1.0
+            t.text = txt
+            return t
+
+        arr.markers.append(text(0, cx, float(f.y1) + 30, "N  -  shore (Paleochori beach), 2-4 m deep"))
+        arr.markers.append(text(1, cx, float(f.y0) - 30, "S  -  open sea, deeper water"))
+        arr.markers.append(text(2, float(f.x0) + 20, float(f.y0) - 30, "start", 18.0))
+        arrow = Marker()
+        arrow.header.frame_id = FRAME_MAP
+        arrow.ns, arrow.id = "bay_labels", 3
+        arrow.type, arrow.action = Marker.ARROW, Marker.ADD
+        arrow.pose.position.x, arrow.pose.position.y = float(f.x1) + 40, float(f.y1) - 120
+        q = yaw_to_quat(np.pi / 2)                           # pointing north
+        arrow.pose.orientation.x, arrow.pose.orientation.y, arrow.pose.orientation.z, arrow.pose.orientation.w = q
+        arrow.scale.x, arrow.scale.y, arrow.scale.z = 80.0, 8.0, 8.0
+        arrow.color.r = arrow.color.g = arrow.color.b = 0.25
+        arrow.color.a = 1.0
+        arr.markers.append(arrow)
+        self.pub_labels.publish(arr)
 
 
 def main(args=None):
