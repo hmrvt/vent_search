@@ -1,0 +1,27 @@
+{
+  // Run the whole project in the browser with GitHub Codespaces (or locally with
+  // Docker + the VS Code Dev Containers extension). ROS 2 Jazzy on Ubuntu 24.04,
+  // plus a lightweight desktop over noVNC on port 6080 for RViz.
+  "name": "vent_search (ROS 2 Jazzy)",
+  "image": "osrf/ros:jazzy-desktop",
+  "hostRequirements": { "cpus": 2, "memory": "8gb" },
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {
+      "password": "ros",
+      "webPort": "6080",
+      "vncPort": "5901"
+    }
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Desktop (RViz)", "onAutoForward": "notify" }
+  },
+  "remoteEnv": {
+    "DISPLAY": ":1",
+    "PYTHONPATH": "${containerWorkspaceFolder}"
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python"] }
+  }
+}

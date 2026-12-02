@@ -1,0 +1,28 @@
+# Parameters for the vent search demo. Edit here or override on the command line, e.g.
+#   ros2 launch vent_search_ros vent_search.launch.py seed:=205 budget_m:=3000
+sim_node:
+  ros__parameters:
+    seed: 200            # random seed: current direction, sensor errors, noise
+    dt: 0.2              # simulation step (s)
+    time_scale: 20.0     # x real time; a 15 km dive is ~4.5 h of sim time, ~14 min at 20x
+    gps_sd: 3.0          # GPS fix error (m)
+    compass_dev_deg: 2.0 # spread of the compass deviation (deg)
+    gyro_bias_dph: 10.0  # spread of the gyro bias (deg/h)
+    current_ms: 0.08     # bottom current speed (m/s)
+
+nav_node:
+  ros__parameters:
+    gps_every_m: 1000.0  # surface for a GPS fix every ... m of travel
+
+search_node:
+  ros__parameters:
+    budget_m: 15000.0    # stop after this distance (m)
+    closeup: true        # close-up box + plume fit before reporting a vent
+    drone_prior: true    # start the map from the bacterial-mat / sea-grass imagery
+    p_inspect: 0.8       # map probability at which a spot gets a close-up box
+    map_period_s: 10.0   # publish /vent_map every ... s of sim time
+
+controller_node:
+  ros__parameters:
+    gain: 0.5            # yaw rate per rad of heading error (1/s)
+    speed: 1.0           # cruise speed through the water (m/s)

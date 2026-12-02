@@ -1,0 +1,298 @@
+/* DATA DESCRIPTION:
+Citation:	Pichler, Thomas; Rovere, Alessio; Khimasia, Anant (2020): Temperature measurements of samples from the Paleochori Bay, Milos, Greece [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.915878, 
+	In: Pichler, T et al. (2020): Hydrothermal areas, microbial mats and sea grass in Paleochori Bay, Milos, Greece [dataset publication series]. PANGAEA, https://doi.org/10.1594/PANGAEA.915881
+Keyword(s):	aerial imagery; bacterial mats; Drone; hydrothermal system; Milos; shallow-water
+Related to:	Khimasia, Anant; Rovere, Alessio; Pichler, Thomas (2020): Hydrothermal areas, microbial mats and sea grass in Paleochori Bay, Milos, Greece. Journal of Maps, 16(2), 348-356, https://doi.org/10.1080/17445647.2020.1748131
+Coverage:	MEDIAN LATITUDE: 36.672290 * MEDIAN LONGITUDE: 24.517774 * SOUTH-BOUND LATITUDE: 36.669210 * WEST-BOUND LONGITUDE: 24.511670 * NORTH-BOUND LATITUDE: 36.674870 * EAST-BOUND LONGITUDE: 24.525200
+	MINIMUM DEPTH, sediment/rock: 0.1 m * MAXIMUM DEPTH, sediment/rock: 0.1 m
+Event(s):	Milos_M001 (M001) * LATITUDE: 36.672140 * LONGITUDE: 24.517190 * ELEVATION: -9.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M002 (M002) * LATITUDE: 36.673880 * LONGITUDE: 24.516140 * ELEVATION: -4.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M003 (M003) * LATITUDE: 36.673930 * LONGITUDE: 24.516400 * ELEVATION: -4.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M004 (M004) * LATITUDE: 36.672280 * LONGITUDE: 24.513020 * ELEVATION: -6.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M005 (M005) * LATITUDE: 36.672280 * LONGITUDE: 24.513000 * ELEVATION: -6.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M006 (M006) * LATITUDE: 36.673030 * LONGITUDE: 24.512770 * ELEVATION: -4.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M007 (M007) * LATITUDE: 36.672980 * LONGITUDE: 24.512890 * ELEVATION: -4.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M008 (M008) * LATITUDE: 36.674460 * LONGITUDE: 24.518360 * ELEVATION: -3.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M009 (M009) * LATITUDE: 36.674230 * LONGITUDE: 24.518380 * ELEVATION: -3.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M010 (M010) * LATITUDE: 36.674060 * LONGITUDE: 24.518340 * ELEVATION: -4.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M011 (M011) * LATITUDE: 36.673880 * LONGITUDE: 24.518240 * ELEVATION: -4.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M012 (M012) * LATITUDE: 36.673550 * LONGITUDE: 24.518240 * ELEVATION: -5.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M013 (M013) * LATITUDE: 36.673650 * LONGITUDE: 24.518240 * ELEVATION: -5.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M014 (M014) * LATITUDE: 36.673490 * LONGITUDE: 24.518190 * ELEVATION: -6.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M015 (M015) * LATITUDE: 36.673370 * LONGITUDE: 24.518170 * ELEVATION: -6.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M016 (M016) * LATITUDE: 36.673210 * LONGITUDE: 24.518110 * ELEVATION: -6.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M017 (M017) * LATITUDE: 36.672760 * LONGITUDE: 24.517900 * ELEVATION: -8.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M018 (M018) * LATITUDE: 36.672240 * LONGITUDE: 24.517760 * ELEVATION: -9.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M019 (M019) * LATITUDE: 36.671810 * LONGITUDE: 24.518030 * ELEVATION: -10.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M020 (M020) * LATITUDE: 36.671410 * LONGITUDE: 24.517990 * ELEVATION: -11.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M021 (M021) * LATITUDE: 36.671120 * LONGITUDE: 24.518000 * ELEVATION: -12.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M022 (M022) * LATITUDE: 36.670670 * LONGITUDE: 24.517970 * ELEVATION: -13.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M023 (M023) * LATITUDE: 36.670290 * LONGITUDE: 24.518030 * ELEVATION: -15.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M024 (M024) * LATITUDE: 36.669900 * LONGITUDE: 24.518090 * ELEVATION: -16.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M025 (M025) * LATITUDE: 36.674350 * LONGITUDE: 24.519870 * ELEVATION: -2.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M026 (M026) * LATITUDE: 36.674050 * LONGITUDE: 24.519790 * ELEVATION: -4.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M027 (M027) * LATITUDE: 36.673700 * LONGITUDE: 24.519680 * ELEVATION: -5.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M028 (M028) * LATITUDE: 36.673300 * LONGITUDE: 24.519640 * ELEVATION: -6.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M029 (M029) * LATITUDE: 36.672790 * LONGITUDE: 24.519400 * ELEVATION: -8.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M030 (M030) * LATITUDE: 36.672420 * LONGITUDE: 24.519440 * ELEVATION: -9.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M031 (M031) * LATITUDE: 36.672120 * LONGITUDE: 24.519310 * ELEVATION: -10.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M032 (M032) * LATITUDE: 36.671670 * LONGITUDE: 24.519180 * ELEVATION: -11.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M033 (M033) * LATITUDE: 36.671120 * LONGITUDE: 24.518930 * ELEVATION: -12.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M034 (M034) * LATITUDE: 36.670900 * LONGITUDE: 24.518730 * ELEVATION: -13.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M035 (M035) * LATITUDE: 36.673870 * LONGITUDE: 24.516190 * ELEVATION: -5.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M036 (M036) * LATITUDE: 36.674430 * LONGITUDE: 24.517130 * ELEVATION: -2.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M037 (M037) * LATITUDE: 36.674200 * LONGITUDE: 24.517160 * ELEVATION: -3.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M038 (M038) * LATITUDE: 36.673800 * LONGITUDE: 24.517080 * ELEVATION: -5.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M039 (M039) * LATITUDE: 36.673510 * LONGITUDE: 24.517030 * ELEVATION: -6.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M040 (M040) * LATITUDE: 36.673170 * LONGITUDE: 24.517050 * ELEVATION: -6.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M041 (M041) * LATITUDE: 36.672990 * LONGITUDE: 24.517070 * ELEVATION: -7.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M042 (M042) * LATITUDE: 36.672720 * LONGITUDE: 24.517080 * ELEVATION: -8.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M043 (M043) * LATITUDE: 36.672490 * LONGITUDE: 24.517040 * ELEVATION: -8.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M044 (M044) * LATITUDE: 36.672200 * LONGITUDE: 24.517080 * ELEVATION: -9.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M045 (M045) * LATITUDE: 36.671910 * LONGITUDE: 24.517030 * ELEVATION: -10.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M046 (M046) * LATITUDE: 36.671620 * LONGITUDE: 24.516960 * ELEVATION: -10.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M047 (M047) * LATITUDE: 36.671080 * LONGITUDE: 24.516910 * ELEVATION: -12.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M048 (M048) * LATITUDE: 36.673940 * LONGITUDE: 24.520970 * ELEVATION: -4.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M049 (M049) * LATITUDE: 36.673550 * LONGITUDE: 24.520850 * ELEVATION: -5.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M050 (M050) * LATITUDE: 36.673450 * LONGITUDE: 24.520670 * ELEVATION: -6.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M051 (M051) * LATITUDE: 36.672490 * LONGITUDE: 24.520440 * ELEVATION: -7.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M052 (M052) * LATITUDE: 36.672360 * LONGITUDE: 24.520210 * ELEVATION: -9.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M053 (M053) * LATITUDE: 36.671940 * LONGITUDE: 24.520140 * ELEVATION: -9.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M054 (M054) * LATITUDE: 36.671520 * LONGITUDE: 24.520010 * ELEVATION: -10.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M055 (M055) * LATITUDE: 36.671260 * LONGITUDE: 24.519960 * ELEVATION: -11.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M056 (M056) * LATITUDE: 36.670830 * LONGITUDE: 24.519780 * ELEVATION: -12.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M057 (M057) * LATITUDE: 36.670490 * LONGITUDE: 24.519740 * ELEVATION: -13.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M058 (M058) * LATITUDE: 36.670620 * LONGITUDE: 24.519620 * ELEVATION: -14.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M059 (M059) * LATITUDE: 36.674210 * LONGITUDE: 24.514530 * ELEVATION: -2.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M060 (M060) * LATITUDE: 36.673940 * LONGITUDE: 24.514600 * ELEVATION: -3.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M061 (M061) * LATITUDE: 36.673680 * LONGITUDE: 24.514600 * ELEVATION: -4.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M062 (M062) * LATITUDE: 36.672970 * LONGITUDE: 24.514700 * ELEVATION: -5.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M063 (M063) * LATITUDE: 36.672190 * LONGITUDE: 24.514660 * ELEVATION: -7.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M064 (M064) * LATITUDE: 36.670890 * LONGITUDE: 24.514480 * ELEVATION: -10.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M065 (M065) * LATITUDE: 36.670450 * LONGITUDE: 24.514350 * ELEVATION: -11.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M066 (M066) * LATITUDE: 36.669210 * LONGITUDE: 24.514190 * ELEVATION: -14.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M067 (M067) * LATITUDE: 36.674570 * LONGITUDE: 24.516780 * ELEVATION: -2.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M068 (M068) * LATITUDE: 36.674530 * LONGITUDE: 24.516760 * ELEVATION: -2.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M069 (M069) * LATITUDE: 36.674510 * LONGITUDE: 24.516770 * ELEVATION: -2.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M070 (M070) * LATITUDE: 36.672810 * LONGITUDE: 24.523450 * ELEVATION: -5.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M071 (M071) * LATITUDE: 36.672250 * LONGITUDE: 24.523470 * ELEVATION: -8.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M072 (M072) * LATITUDE: 36.671820 * LONGITUDE: 24.523400 * ELEVATION: -9.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M073 (M073) * LATITUDE: 36.671210 * LONGITUDE: 24.523340 * ELEVATION: -11.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M074 (M074) * LATITUDE: 36.670700 * LONGITUDE: 24.523200 * ELEVATION: -13.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M075 (M075) * LATITUDE: 36.670220 * LONGITUDE: 24.523110 * ELEVATION: -14.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M076 (M076) * LATITUDE: 36.673540 * LONGITUDE: 24.513280 * ELEVATION: -2.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M077 (M077) * LATITUDE: 36.673060 * LONGITUDE: 24.513080 * ELEVATION: -4.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M078 (M078) * LATITUDE: 36.672670 * LONGITUDE: 24.513290 * ELEVATION: -5.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M079 (M079) * LATITUDE: 36.671870 * LONGITUDE: 24.513230 * ELEVATION: -6.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M080 (M080) * LATITUDE: 36.671640 * LONGITUDE: 24.513310 * ELEVATION: -6.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M081 (M081) * LATITUDE: 36.671160 * LONGITUDE: 24.513360 * ELEVATION: -8.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M082 (M082) * LATITUDE: 36.670530 * LONGITUDE: 24.513220 * ELEVATION: -10.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M083 (M083) * LATITUDE: 36.669920 * LONGITUDE: 24.513180 * ELEVATION: -11.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M084 (M084) * LATITUDE: 36.674870 * LONGITUDE: 24.517020 * ELEVATION: -2.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M085 (M085) * LATITUDE: 36.672190 * LONGITUDE: 24.525200 * ELEVATION: -6.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M086 (M086) * LATITUDE: 36.671610 * LONGITUDE: 24.525020 * ELEVATION: -8.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M087 (M087) * LATITUDE: 36.671060 * LONGITUDE: 24.524970 * ELEVATION: -11.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M088 (M088) * LATITUDE: 36.670550 * LONGITUDE: 24.524820 * ELEVATION: -12.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M089 (M089) * LATITUDE: 36.670060 * LONGITUDE: 24.524840 * ELEVATION: -14.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M090 (M090) * LATITUDE: 36.671530 * LONGITUDE: 24.511670 * ELEVATION: -3.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M091 (M091) * LATITUDE: 36.670900 * LONGITUDE: 24.511720 * ELEVATION: -6.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M092 (M092) * LATITUDE: 36.670400 * LONGITUDE: 24.511790 * ELEVATION: -9.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M093 (M093) * LATITUDE: 36.669850 * LONGITUDE: 24.511870 * ELEVATION: -10.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M094 (M094) * LATITUDE: 36.669490 * LONGITUDE: 24.512030 * ELEVATION: -11.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M095 (M095) * LATITUDE: 36.674550 * LONGITUDE: 24.516750 * ELEVATION: -2.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M096 (M096) * LATITUDE: 36.674560 * LONGITUDE: 24.516760 * ELEVATION: -2.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M097 (M097) * LATITUDE: 36.674410 * LONGITUDE: 24.516770 * ELEVATION: -2.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M098 (M098) * LATITUDE: 36.674430 * LONGITUDE: 24.516780 * ELEVATION: -2.2 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M099 (M099) * LATITUDE: 36.674400 * LONGITUDE: 24.516780 * ELEVATION: -2.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M100 (M100) * LATITUDE: 36.674390 * LONGITUDE: 24.516790 * ELEVATION: -2.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M101 (M101) * LATITUDE: 36.670450 * LONGITUDE: 24.523800 * ELEVATION: -12.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M102 (M102) * LATITUDE: 36.673990 * LONGITUDE: 24.515780 * ELEVATION: -4.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M103 (M103) * LATITUDE: 36.674050 * LONGITUDE: 24.515730 * ELEVATION: -4.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M104 (M104) * LATITUDE: 36.669920 * LONGITUDE: 24.513160 * ELEVATION: -11.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M105 (M105) * LATITUDE: 36.674490 * LONGITUDE: 24.516780 * ELEVATION: -2.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M106 (M106) * LATITUDE: 36.669920 * LONGITUDE: 24.513180 * ELEVATION: -11.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M107 (M107) * LATITUDE: 36.669920 * LONGITUDE: 24.513160 * ELEVATION: -11.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M117 (M117) * LATITUDE: 36.671660 * LONGITUDE: 24.522090 * ELEVATION: -10.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M118 (M118) * LATITUDE: 36.671980 * LONGITUDE: 24.522110 * ELEVATION: -9.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M119 (M119) * LATITUDE: 36.671560 * LONGITUDE: 24.521810 * ELEVATION: -10.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M120 (M120) * LATITUDE: 36.671400 * LONGITUDE: 24.522190 * ELEVATION: -11.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M121 (M121) * LATITUDE: 36.670000 * LONGITUDE: 24.521610 * ELEVATION: -17.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M122 (M122) * LATITUDE: 36.670010 * LONGITUDE: 24.521370 * ELEVATION: -16.8 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M123 (M123) * LATITUDE: 36.671500 * LONGITUDE: 24.520780 * ELEVATION: -11.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M124 (M124) * LATITUDE: 36.672110 * LONGITUDE: 24.517160 * ELEVATION: -9.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M125 (M125) * LATITUDE: 36.671630 * LONGITUDE: 24.521580 * ELEVATION: -11.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M126 (M126) * LATITUDE: 36.671620 * LONGITUDE: 24.521570 * ELEVATION: -11.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M127 (M127) * LATITUDE: 36.671620 * LONGITUDE: 24.521530 * ELEVATION: -11.6 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M128 (M128) * LATITUDE: 36.673960 * LONGITUDE: 24.515770 * ELEVATION: -4.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M129 (M129) * LATITUDE: 36.673810 * LONGITUDE: 24.516550 * ELEVATION: -5.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M130 (M130) * LATITUDE: 36.671750 * LONGITUDE: 24.518130 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M131 (M131) * LATITUDE: 36.671750 * LONGITUDE: 24.518500 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M132 (M132) * LATITUDE: 36.671960 * LONGITUDE: 24.518720 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M133 (M133) * LATITUDE: 36.671950 * LONGITUDE: 24.518720 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M138 (M138) * LATITUDE: 36.669640 * LONGITUDE: 24.515990 * ELEVATION: -15.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M139 (M139) * LATITUDE: 36.670210 * LONGITUDE: 24.516050 * ELEVATION: -14.0 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M140 (M140) * LATITUDE: 36.670780 * LONGITUDE: 24.516180 * ELEVATION: -12.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M141 (M141) * LATITUDE: 36.671400 * LONGITUDE: 24.516180 * ELEVATION: -10.9 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M142 (M142) * LATITUDE: 36.671990 * LONGITUDE: 24.516260 * ELEVATION: -9.5 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M143 (M143) * LATITUDE: 36.672610 * LONGITUDE: 24.516300 * ELEVATION: -8.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M144 (M144) * LATITUDE: 36.673280 * LONGITUDE: 24.516260 * ELEVATION: -6.4 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M145 (M145) * LATITUDE: 36.672550 * LONGITUDE: 24.516880 * ELEVATION: -8.7 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M146 (M146) * LATITUDE: 36.673500 * LONGITUDE: 24.517460 * ELEVATION: -6.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M147 (M147) * LATITUDE: 36.673500 * LONGITUDE: 24.517420 * ELEVATION: -6.3 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M148 (M148) * LATITUDE: 36.672190 * LONGITUDE: 24.518500 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M149 (M149) * LATITUDE: 36.672190 * LONGITUDE: 24.518510 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M150 (M150) * LATITUDE: 36.672190 * LONGITUDE: 24.518510 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M151 (M151) * LATITUDE: 36.672100 * LONGITUDE: 24.518500 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M152 (M152) * LATITUDE: 36.672100 * LONGITUDE: 24.518500 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+	Milos_M153 (M153) * LATITUDE: 36.672110 * LONGITUDE: 24.518500 * ELEVATION: -10.1 m * LOCATION: Palaeochori Bay, Milos, Greece * METHOD/DEVICE: Sampling by diver (DIVER)
+Parameter(s):	Event label (Event) * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de)
+	Optional event label (Event 2) * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de)
+	Latitude of event (Latitude) * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de)
+	Longitude of event (Longitude) * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de)
+	Elevation of event [m] (Elevation) * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de)
+	DEPTH, sediment/rock [m] (Depth sed) * GEOCODE * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de)
+	Temperature, water [°C] (Temp) * PI: Pichler, Thomas (https://orcid.org/0000-0003-3327-2451, Pichler@uni-bremen.de) * METHOD/DEVICE: Temperature probe (TP)
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Size:	140 data points
+*/
+Event	Event 2	Latitude	Longitude	Elevation [m]	Depth sed [m]	Temp [°C]
+Milos_M001	M001	36.6721	24.5172	-9.9	0.1	113.0
+Milos_M002	M002	36.6739	24.5161	-4.4	0.1	98.4
+Milos_M003	M003	36.6739	24.5164	-4.4	0.1	68.0
+Milos_M004	M004	36.6723	24.5130	-6.2	0.1	38.8
+Milos_M005	M005	36.6723	24.5130	-6.2	0.1	23.7
+Milos_M006	M006	36.6730	24.5128	-4.0	0.1	24.0
+Milos_M007	M007	36.6730	24.5129	-4.4	0.1	52.8
+Milos_M008	M008	36.6745	24.5184	-3.2	0.1	23.1
+Milos_M009	M009	36.6742	24.5184	-3.9	0.1	23.4
+Milos_M010	M010	36.6741	24.5183	-4.4	0.1	24.3
+Milos_M011	M011	36.6739	24.5182	-4.9	0.1	23.6
+Milos_M012	M012	36.6735	24.5182	-5.3	0.1	26.6
+Milos_M013	M013	36.6737	24.5182	-5.8	0.1	23.7
+Milos_M014	M014	36.6735	24.5182	-6.1	0.1	39.0
+Milos_M015	M015	36.6734	24.5182	-6.4	0.1	23.0
+Milos_M016	M016	36.6732	24.5181	-6.8	0.1	22.6
+Milos_M017	M017	36.6728	24.5179	-8.2	0.1	48.5
+Milos_M018	M018	36.6722	24.5178	-9.4	0.1	70.2
+Milos_M019	M019	36.6718	24.5180	-10.6	0.1	43.6
+Milos_M020	M020	36.6714	24.5180	-11.7	0.1	22.7
+Milos_M021	M021	36.6711	24.5180	-12.5	0.1	22.3
+Milos_M022	M022	36.6707	24.5180	-13.7	0.1	22.4
+Milos_M023	M023	36.6703	24.5180	-15.0	0.1	22.4
+Milos_M024	M024	36.6699	24.5181	-16.2	0.1	22.3
+Milos_M025	M025	36.6743	24.5199	-2.8	0.1	22.6
+Milos_M026	M026	36.6741	24.5198	-4.2	0.1	27.5
+Milos_M027	M027	36.6737	24.5197	-5.0	0.1	23.0
+Milos_M028	M028	36.6733	24.5196	-6.8	0.1	22.6
+Milos_M029	M029	36.6728	24.5194	-8.0	0.1	58.6
+Milos_M030	M030	36.6724	24.5194	-9.1	0.1	43.5
+Milos_M031	M031	36.6721	24.5193	-10.0	0.1	44.0
+Milos_M032	M032	36.6717	24.5192	-11.1	0.1	35.3
+Milos_M033	M033	36.6711	24.5189	-12.2	0.1	23.1
+Milos_M034	M034	36.6709	24.5187	-13.3	0.1	22.0
+Milos_M035	M035	36.6739	24.5162	-5.0	0.1	98.0
+Milos_M036	M036	36.6744	24.5171	-2.4	0.1	23.4
+Milos_M037	M037	36.6742	24.5172	-3.7	0.1	99.1
+Milos_M038	M038	36.6738	24.5171	-5.2	0.1	53.5
+Milos_M039	M039	36.6735	24.5170	-6.3	0.1	41.0
+Milos_M040	M040	36.6732	24.5171	-6.6	0.1	63.2
+Milos_M041	M041	36.6730	24.5171	-7.2	0.1	69.0
+Milos_M042	M042	36.6727	24.5171	-8.0	0.1	58.0
+Milos_M043	M043	36.6725	24.5170	-8.3	0.1	100.6
+Milos_M044	M044	36.6722	24.5171	-9.2	0.1	62.9
+Milos_M045	M045	36.6719	24.5170	-10.0	0.1	60.5
+Milos_M046	M046	36.6716	24.5170	-10.8	0.1	87.7
+Milos_M047	M047	36.6711	24.5169	-12.1	0.1	22.8
+Milos_M048	M048	36.6739	24.5210	-4.0	0.1	23.0
+Milos_M049	M049	36.6735	24.5208	-5.7	0.1	27.6
+Milos_M050	M050	36.6735	24.5207	-6.3	0.1	48.0
+Milos_M051	M051	36.6725	24.5204	-7.8	0.1	22.4
+Milos_M052	M052	36.6724	24.5202	-9.2	0.1	22.5
+Milos_M053	M053	36.6719	24.5201	-9.8	0.1	62.1
+Milos_M054	M054	36.6715	24.5200	-10.7	0.1	88.2
+Milos_M055	M055	36.6713	24.5200	-11.7	0.1	22.3
+Milos_M056	M056	36.6708	24.5198	-12.5	0.1	43.5
+Milos_M057	M057	36.6705	24.5197	-13.5	0.1	22.3
+Milos_M058	M058	36.6706	24.5196	-14.5	0.1	22.3
+Milos_M059	M059	36.6742	24.5145	-2.4	0.1	23.1
+Milos_M060	M060	36.6739	24.5146	-3.4	0.1	98.1
+Milos_M061	M061	36.6737	24.5146	-4.3	0.1	37.0
+Milos_M062	M062	36.6730	24.5147	-5.8	0.1	22.3
+Milos_M063	M063	36.6722	24.5147	-7.3	0.1	22.7
+Milos_M064	M064	36.6709	24.5145	-10.3	0.1	23.6
+Milos_M065	M065	36.6705	24.5144	-11.3	0.1	51.8
+Milos_M066	M066	36.6692	24.5142	-14.5	0.1	51.0
+Milos_M067	M067	36.6746	24.5168	-2.3	0.1	89.0
+Milos_M068	M068	36.6745	24.5168	-2.3	0.1	84.5
+Milos_M069	M069	36.6745	24.5168	-2.4	0.1	82.2
+Milos_M070	M070	36.6728	24.5235	-5.2	0.1	22.6
+Milos_M071	M071	36.6722	24.5235	-8.6	0.1	22.6
+Milos_M072	M072	36.6718	24.5234	-9.4	0.1	22.7
+Milos_M073	M073	36.6712	24.5233	-11.1	0.1	22.6
+Milos_M074	M074	36.6707	24.5232	-13.1	0.1	22.5
+Milos_M075	M075	36.6702	24.5231	-14.3	0.1	22.4
+Milos_M076	M076	36.6735	24.5133	-2.9	0.1	23.2
+Milos_M077	M077	36.6731	24.5131	-4.4	0.1	98.3
+Milos_M078	M078	36.6727	24.5133	-5.0	0.1	34.4
+Milos_M079	M079	36.6719	24.5132	-6.4	0.1	101.6
+Milos_M080	M080	36.6716	24.5133	-6.9	0.1	90.1
+Milos_M081	M081	36.6712	24.5134	-8.4	0.1	50.8
+Milos_M082	M082	36.6705	24.5132	-10.0	0.1	44.4
+Milos_M083	M083	36.6699	24.5132	-11.1	0.1	117.0
+Milos_M084	M084	36.6749	24.5170	-2.0	0.1	84.5
+Milos_M085	M085	36.6722	24.5252	-6.5	0.1	22.4
+Milos_M086	M086	36.6716	24.5250	-8.6	0.1	22.2
+Milos_M087	M087	36.6711	24.5250	-11.0	0.1	22.4
+Milos_M088	M088	36.6705	24.5248	-12.7	0.1	22.5
+Milos_M089	M089	36.6701	24.5248	-14.7	0.1	22.4
+Milos_M090	M090	36.6715	24.5117	-3.6	0.1	22.9
+Milos_M091	M091	36.6709	24.5117	-6.9	0.1	22.8
+Milos_M092	M092	36.6704	24.5118	-9.7	0.1	22.7
+Milos_M093	M093	36.6698	24.5119	-10.8	0.1	22.8
+Milos_M094	M094	36.6695	24.5120	-11.5	0.1	79.6
+Milos_M095	M095	36.6746	24.5167	-2.4	0.1	37.0
+Milos_M096	M096	36.6746	24.5168	-2.4	0.1	27.0
+Milos_M097	M097	36.6744	24.5168	-2.3	0.1	95.0
+Milos_M098	M098	36.6744	24.5168	-2.2	0.1	96.4
+Milos_M099	M099	36.6744	24.5168	-2.3	0.1	87.2
+Milos_M100	M100	36.6744	24.5168	-2.5	0.1	57.2
+Milos_M101	M101	36.6705	24.5238	-12.0	0.1	48.9
+Milos_M102	M102	36.6740	24.5158	-4.0	0.1	111.0
+Milos_M103	M103	36.6741	24.5157	-4.0	0.1	110.0
+Milos_M104	M104	36.6699	24.5132	-11.1	0.1	122.4
+Milos_M105	M105	36.6745	24.5168	-2.3	0.1	95.0
+Milos_M106	M106	36.6699	24.5132	-11.0	0.1	63.0
+Milos_M107	M107	36.6699	24.5132	-11.1	0.1	122.3
+Milos_M117	M117	36.6717	24.5221	-10.5	0.1	70.6
+Milos_M118	M118	36.6720	24.5221	-9.6	0.1	86.7
+Milos_M119	M119	36.6716	24.5218	-10.9	0.1	52.4
+Milos_M120	M120	36.6714	24.5222	-11.8	0.1	86.3
+Milos_M121	M121	36.6700	24.5216	-17.1	0.1	44.6
+Milos_M122	M122	36.6700	24.5214	-16.8	0.1	22.7
+Milos_M123	M123	36.6715	24.5208	-11.6	0.1	67.5
+Milos_M124	M124	36.6721	24.5172	-9.5	0.1	72.4
+Milos_M125	M125	36.6716	24.5216	-11.1	0.1	122.0
+Milos_M126	M126	36.6716	24.5216	-11.6	0.1	39.7
+Milos_M127	M127	36.6716	24.5215	-11.6	0.1	23.2
+Milos_M128	M128	36.6740	24.5158	-4.0	0.1	110.0
+Milos_M129	M129	36.6738	24.5165	-5.3	0.1	78.0
+Milos_M130	M130	36.6718	24.5181	-10.1	0.1	45.8
+Milos_M131	M131	36.6718	24.5185	-10.1	0.1	44.6
+Milos_M132	M132	36.6720	24.5187	-10.1	0.1	48.4
+Milos_M133	M133	36.6720	24.5187	-10.1	0.1	77.0
+Milos_M138	M138	36.6696	24.5160	-15.4	0.1	23.6
+Milos_M139	M139	36.6702	24.5160	-14.0	0.1	93.6
+Milos_M140	M140	36.6708	24.5162	-12.5	0.1	22.1
+Milos_M141	M141	36.6714	24.5162	-10.9	0.1	22.2
+Milos_M142	M142	36.6720	24.5163	-9.5	0.1	22.3
+Milos_M143	M143	36.6726	24.5163	-8.1	0.1	38.9
+Milos_M144	M144	36.6733	24.5163	-6.4	0.1	23.2
+Milos_M145	M145	36.6726	24.5169	-8.7	0.1	29.4
+Milos_M146	M146	36.6735	24.5175	-6.3	0.1	81.6
+Milos_M147	M147	36.6735	24.5174	-6.3	0.1	89.9
+Milos_M148	M148	36.6722	24.5185	-10.1	0.1	26.1
+Milos_M149	M149	36.6722	24.5185	-10.1	0.1	31.8
+Milos_M150	M150	36.6722	24.5185	-10.1	0.1	38.6
+Milos_M151	M151	36.6721	24.5185	-10.1	0.1	91.8
+Milos_M152	M152	36.6721	24.5185	-10.1	0.1	100.6
+Milos_M153	M153	36.6721	24.5185	-10.1	0.1	101.2

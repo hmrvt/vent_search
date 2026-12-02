@@ -1,0 +1,8 @@
+20 seeds, budget 15 km, 14 vents in the bay. Medians/means per dive; found/false within 10, 15 and 25 m of a true vent:
+                        runs  first_find_m  never_found  found_10  false_10  precision_10  found_15  false_15  found_25  false_25  median_error_m  nav_error_end_m
+planner                                                                                                                                                           
+lawnmower                 20       9709.40           10       0.9      1.20          0.43      1.35      0.75       1.7      0.40           12.95             4.19
+adaptive                  20       1583.49            0       8.1      7.90          0.51     10.70      5.00      12.0      2.45           10.08             4.88
+adaptive+closeup          20       1156.11            0       8.4      1.40          0.86      9.15      0.60       9.5      0.15            5.62             3.97
+adaptive+closeup+prior    20       1232.07            0       8.7      1.55          0.85      9.50      0.70       9.7      0.35            4.97             3.14
+figures in /home/claude/w/neural/vent_search/figures

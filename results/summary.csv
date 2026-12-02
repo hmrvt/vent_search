@@ -1,0 +1,5 @@
+planner,runs,first_find_m,never_found,found_10,false_10,precision_10,found_15,false_15,found_25,false_25,median_error_m,nav_error_end_m
+lawnmower,20,9709.399,10,0.9,1.2,0.429,1.35,0.75,1.7,0.4,12.952,4.195
+adaptive,20,1583.494,0,8.1,7.9,0.506,10.7,5.0,12.0,2.45,10.079,4.884
+adaptive+closeup,20,1156.108,0,8.4,1.4,0.857,9.15,0.6,9.5,0.15,5.623,3.967
+adaptive+closeup+prior,20,1232.073,0,8.7,1.55,0.849,9.5,0.7,9.7,0.35,4.969,3.139
