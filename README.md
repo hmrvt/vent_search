@@ -192,6 +192,13 @@ Perfect navigation (an upper bound): 10.6 found, 0.8 false, 2 m median error.
 
 ## ROS 2 (`ros2_ws/`)
 
+![ROS 2 simulation in RViz](media/ros_sim.gif)
+
+*A 3 km dive in RViz (2× speed; full video: [`media/ros_sim.mp4`](media/ros_sim.mp4)).
+Grey shading: water depth (light = shallow, toward the shore). Blue squares:
+the vehicle's vent-probability map filling in. Lines: true and estimated
+(EKF) tracks; the dense loops are close-up boxes over likely vents.*
+
 The search also runs as four ROS 2 (Jazzy) nodes that talk only through
 standard messages: a vehicle and sensor simulator that owns the simulation
 clock, the EKF (`nav_msgs/Odometry` with covariance, TF), the search

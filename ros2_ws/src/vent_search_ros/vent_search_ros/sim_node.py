@@ -196,11 +196,11 @@ class SimNode(Node):
             m.header.frame_id = FRAME_MAP
             m.ns, m.id = "true_vents", i
             m.type, m.action = Marker.CYLINDER, Marker.ADD
-            m.pose.position.x, m.pose.position.y = float(v.x), float(v.y)
+            m.pose.position.x, m.pose.position.y, m.pose.position.z = float(v.x), float(v.y), 1.0
             m.pose.orientation.w = 1.0
-            m.scale.x = m.scale.y = 6.0
-            m.scale.z = 1.0
-            m.color.r, m.color.g, m.color.b, m.color.a = 0.1, 0.1, 0.1, 0.8
+            m.scale.x = m.scale.y = 14.0                     # drawn larger than life so it shows at bay scale
+            m.scale.z = 0.5
+            m.color.r, m.color.g, m.color.b, m.color.a = 0.05, 0.05, 0.05, 0.9
             arr.markers.append(m)
         self.pub_vents.publish(arr)
 
@@ -235,8 +235,9 @@ class SimNode(Node):
             t.text = txt
             return t
 
-        arr.markers.append(text(0, cx, float(f.y1) + 30, "N  -  shore (Paleochori beach), 2-4 m deep"))
-        arr.markers.append(text(1, cx, float(f.y0) - 30, "S  -  open sea, deeper water"))
+        # RViz's text font drops spaces, so labels are single words (one per line)
+        arr.markers.append(text(0, cx, float(f.y1) + 40, "SHORE\n(north)"))
+        arr.markers.append(text(1, cx, float(f.y0) - 45, "SEA\n(south)"))
         arr.markers.append(text(2, float(f.x0) + 20, float(f.y0) - 30, "start", 18.0))
         arrow = Marker()
         arrow.header.frame_id = FRAME_MAP

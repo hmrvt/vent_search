@@ -73,6 +73,8 @@ Visualization Manager:
       Angle Tolerance: 0.1
       Covariance:
         Value: true
+        Orientation:
+          Value: false
         Position:
           Value: true
           Scale: 2

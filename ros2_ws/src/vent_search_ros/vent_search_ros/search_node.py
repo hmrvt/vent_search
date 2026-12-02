@@ -112,9 +112,10 @@ class SearchNode(Node):
             m.header = pa.header
             m.ns, m.id = "reported_vents", i
             m.type, m.action = Marker.SPHERE, Marker.ADD
-            m.pose = ps
-            m.scale.x = m.scale.y = m.scale.z = 5.0
-            m.color.r, m.color.g, m.color.b, m.color.a = 0.1, 0.65, 0.3, 0.9
+            m.pose.position.x, m.pose.position.y, m.pose.position.z = float(x), float(y), 2.0
+            m.pose.orientation.w = 1.0
+            m.scale.x = m.scale.y = m.scale.z = 10.0       # larger than life so it shows at bay scale
+            m.color.r, m.color.g, m.color.b, m.color.a = 0.1, 0.8, 0.3, 1.0
             arr.markers.append(m)
         self.pub_reports.publish(pa)
         self.pub_markers.publish(arr)
