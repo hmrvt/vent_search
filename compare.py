@@ -133,7 +133,7 @@ def figures(d):
             ax.scatter(x, y, marker="o" if e <= 10 else "x", s=40,
                        color="#1a9850" if e <= 10 else "#d73027", zorder=5)
         ax.set_title(f"{setup}: {r['found_10']} of {r['n_vents']} vents found within 10 m, "
-                     f"{r['false_10']} false reports\n(15 km, seed {seed}; shading = final belief map)",
+                     f"{r['false_10']} false reports\n(simulated, 15 km, seed {seed}; shading = final belief map)",
                      fontsize=10)
         ax.set_aspect("equal")
         ax.set_xlabel("east (m)")
@@ -162,9 +162,13 @@ def figures(d):
         ax.set_ylabel(lab)
         ax.grid(axis="y", color="#e6e6e6")
         ax.set_axisbelow(True)
-    fig.suptitle(f"{len(d.seed.unique())} simulated dives per set-up, Paleochori Bay "
-                 f"(14 vents, unknown current, noisy sensor and navigation)", fontsize=11)
+    fig.suptitle(f"{len(d.seed.unique())} simulated dives per set-up (seeds {int(d.seed.min())}-{int(d.seed.max())}), "
+                 f"Paleochori Bay: 14 vents, unknown current, noisy sensor, EKF navigation, GPS fix every 1 km",
+                 fontsize=11)
     fig.tight_layout()
+    fig.text(0.01, -0.03, "First panel: a dive that found no vent within 10 m is counted as the full 15 km "
+             "(15,000 m), which is why the lawnmower's upper whisker sits exactly there.",
+             fontsize=9, color="#444444", ha="left")
     fig.savefig(FIG / "fig2_performance.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
 
@@ -186,7 +190,7 @@ def figures(d):
     ax.grid(color="#eeeeee")
     ax.set_axisbelow(True)
     ax.legend(loc="lower right", fontsize=8, framealpha=0.95)
-    ax.set_title("How accurate are the vent reports?", fontsize=11)
+    ax.set_title(f"How accurate are the vent reports? (simulated, {d.seed.nunique()} dives per set-up)", fontsize=11)
     fig.tight_layout()
     fig.savefig(FIG / "fig3_report_accuracy.png", dpi=150, bbox_inches="tight")
     plt.close(fig)

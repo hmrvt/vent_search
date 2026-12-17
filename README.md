@@ -10,6 +10,15 @@ and decides where to go next by asking which move would teach it the most.
 The question: **how much faster does an adaptive search find vents than a
 standard pre-planned "lawnmower" survey, and at what cost in false reports?**
 
+## About this project
+
+This is a self-directed learning project by Hannah Roberts, a marine
+geochemist who studied shallow-water hydrothermal systems, including
+Paleochori Bay, for her PhD. It was built with substantial AI coding
+assistance, as a way to learn AUV search, navigation and ROS 2 hands-on.
+It is not expert robotics work, and **all results are from simulation**: no
+vehicle was deployed, and the sensors, plumes and vents are modelled.
+
 ## Why this is a hard problem
 
 * **The signal is downstream of the source.** A vent shows up as a plume
@@ -111,6 +120,15 @@ than 10 m from a true vent.
 | adaptive | 1.6 km | 8.1 | 7.9 | 51% | 10 m |
 | adaptive + close-up | 1.2 km | 8.4 | 1.4 | 86% | 5.6 m |
 | adaptive + close-up + drone prior | 1.2 km | 8.7 | 1.6 | 85% | 5.0 m |
+
+**Reproducibility.** Each dive is a long chain of decisions, so very small
+floating-point differences between computers or library versions can change
+which legs the vehicle flies and, with them, the outcome of a single dive.
+The table was produced with Python 3.13 and NumPy 2.5. Re-running the same 20
+dives of "adaptive + close-up" with Python 3.10 and NumPy 2.2 gave 7.35 vents
+found within 10 m and 82% precision, against 8.4 and 86% above. Treat
+differences of about one vent per dive as within the noise of this
+simulation.
 
 ![example dives](figures/fig1_example_dives.png)
 ![performance](figures/fig2_performance.png)

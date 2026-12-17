@@ -92,11 +92,13 @@ def report():
     ax.set_ylim(bottom=0)
     ax.set_xlabel("distance travelled (m)")
     ax.set_ylabel("position error (m)")
-    ax.set_title("Navigation alone: random survey legs over the bay, DVL drops out near vents,\n"
+    ax.set_title("Navigation alone (simulated): random survey legs over the bay, DVL drops out near vents,\n"
                  f"GPS fix every 2 km (grey lines); {a.seed.nunique()} runs per method", fontsize=10)
     ax.grid(axis="y", color="#eeeeee")
     ax.legend(fontsize=8, loc="upper right")
     fig.tight_layout()
+    fig.text(0.01, -0.04, "Before the first GPS fix (0-2 km) the EKF has not yet learned the compass offset and "
+             "gyro bias,\nso until then it performs like dead reckoning.", fontsize=9, color="#444444", ha="left")
     fig.savefig(FIG / "fig4_navigation.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
 
@@ -126,8 +128,8 @@ def report():
         ax.set_ylim(bottom=0)
         ax.grid(axis="y", color="#eeeeee")
     axes[0].legend(fontsize=8)
-    fig.suptitle(f"Full search (adaptive + close-up + drone prior), {b.seed.nunique()} dives per point; "
-                 "each surfacing costs 40 m", fontsize=10)
+    fig.suptitle(f"Full search, simulated (adaptive + close-up + drone prior), {b.seed.nunique()} dives per point "
+                 f"(seeds {int(b.seed.min())}-{int(b.seed.max())}); each surfacing costs 40 m", fontsize=10)
     fig.tight_layout()
     fig.savefig(FIG / "fig5_surfacing.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
